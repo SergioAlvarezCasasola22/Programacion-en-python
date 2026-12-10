@@ -2,7 +2,7 @@ import json
 from pathlib import Path
 
 
-BASE_DIR = Path(__file__).resolve().parent.parent
+BASE_DIR = Path(__file__).resolve().parent.parent.parent
 RUTA_USUARIOS = BASE_DIR / "datos" / "usuarios.json"
 USUARIOS_INICIALES = [
     {

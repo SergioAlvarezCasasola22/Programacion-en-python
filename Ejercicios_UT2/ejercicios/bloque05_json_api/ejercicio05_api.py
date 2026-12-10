@@ -4,7 +4,7 @@ from pathlib import Path
 import requests
 
 
-BASE_DIR = Path(__file__).resolve().parent.parent
+BASE_DIR = Path(__file__).resolve().parent.parent.parent
 URL_API = "https://jsonplaceholder.typicode.com/users"
 RUTA_REMOTOS = BASE_DIR / "datos" / "usuarios_remotos.json"
 RUTA_RESPALDO = BASE_DIR / "datos" / "usuarios_respaldo.json"

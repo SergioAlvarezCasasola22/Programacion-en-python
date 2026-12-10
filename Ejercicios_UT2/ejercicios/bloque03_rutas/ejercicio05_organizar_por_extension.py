@@ -2,7 +2,7 @@ import shutil
 from pathlib import Path
 
 
-BASE_DIR = Path(__file__).resolve().parent.parent
+BASE_DIR = Path(__file__).resolve().parent.parent.parent
 RESULTADOS_DIR = BASE_DIR / "resultados"
 EXTENSIONES = {
     ".csv": "csv",

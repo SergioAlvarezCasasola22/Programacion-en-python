@@ -1,0 +1,104 @@
+{
+    "equipos": [
+        {
+            "codigo": "PC01",
+            "dispositivo": "Sobremesa",
+            "marca": "Lenovo",
+            "modelo": "ThinkCentre M70",
+            "ram": 16,
+            "precio": 650.0,
+            "departamento": "Administración",
+            "estado": "Disponible"
+        },
+        {
+            "codigo": "PC02",
+            "dispositivo": "Sobremesa",
+            "marca": "HP",
+            "modelo": "ProDesk 400",
+            "ram": 32,
+            "precio": 850.0,
+            "departamento": "Sistemas",
+            "estado": "En uso"
+        },
+        {
+            "codigo": "PC03",
+            "dispositivo": "Sobremesa",
+            "marca": "Dell",
+            "modelo": "OptiPlex 7010",
+            "ram": 16,
+            "precio": 720.0,
+            "departamento": "Administración",
+            "estado": "Disponible"
+        },
+        {
+            "codigo": "PC04",
+            "dispositivo": "Portátil",
+            "marca": "Lenovo",
+            "modelo": "ThinkPad E14",
+            "ram": 16,
+            "precio": 780.0,
+            "departamento": "Ventas",
+            "estado": "En uso"
+        },
+        {
+            "codigo": "PC05",
+            "dispositivo": "Portátil",
+            "marca": "HP",
+            "modelo": "ProBook 450",
+            "ram": 32,
+            "precio": 990.0,
+            "departamento": "Sistemas",
+            "estado": "En uso"
+        },
+        {
+            "codigo": "PC06",
+            "dispositivo": "Portátil",
+            "marca": "Dell",
+            "modelo": "Latitude 5440",
+            "ram": 16,
+            "precio": 870.0,
+            "departamento": "Ventas",
+            "estado": "En reparación"
+        },
+        {
+            "codigo": "PC07",
+            "dispositivo": "Sobremesa",
+            "marca": "Lenovo",
+            "modelo": "ThinkCentre M90",
+            "ram": 32,
+            "precio": 910.0,
+            "departamento": "Sistemas",
+            "estado": "Disponible"
+        },
+        {
+            "codigo": "PC08",
+            "dispositivo": "Portátil",
+            "marca": "Asus",
+            "modelo": "ExpertBook B1",
+            "ram": 8,
+            "precio": 540.0,
+            "departamento": "Administración",
+            "estado": "En uso"
+        },
+        {
+            "codigo": "PC09",
+            "dispositivo": "Sobremesa",
+            "marca": "HP",
+            "modelo": "EliteDesk 800",
+            "ram": 32,
+            "precio": 1100.0,
+            "departamento": "Dirección",
+            "estado": "En uso"
+        },
+        {
+            "codigo": "PC10",
+            "dispositivo": "Portátil",
+            "marca": "Lenovo",
+            "modelo": "ThinkPad T14",
+            "ram": 32,
+            "precio": 1250.0,
+            "departamento": "Dirección",
+            "estado": "Disponible"
+        }
+    ]
+}

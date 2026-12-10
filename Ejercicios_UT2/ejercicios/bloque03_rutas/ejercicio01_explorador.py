@@ -1,7 +1,8 @@
 from pathlib import Path
 
 
-DATOS_DIR = Path("datos")
+BASE_DIR = Path(__file__).resolve().parent.parent.parent
+DATOS_DIR = BASE_DIR / "datos"
 
 DATOS_DIR.mkdir(parents=True, exist_ok=True)
 archivos = sorted(

@@ -1,6 +1,6 @@
 from pathlib import Path
 
-ARCHIVO_USUARIOS = Path(__file__).resolve().parent.parent / "datos" / "usuarios.txt"
+ARCHIVO_USUARIOS = Path(__file__).resolve().parent.parent.parent / "datos" / "usuarios.txt"
 usuarios_por_departamento = {}
 try:
     with open(ARCHIVO_USUARIOS, "r", encoding="utf-8") as archivo:

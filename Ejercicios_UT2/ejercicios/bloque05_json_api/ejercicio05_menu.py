@@ -14,7 +14,7 @@ from ejercicio05_usuarios import (
 )
 
 
-BASE_DIR = Path(__file__).resolve().parent.parent
+BASE_DIR = Path(__file__).resolve().parent.parent.parent
 RUTA_RESPALDO = BASE_DIR / "datos" / "usuarios_respaldo.json"
 
 

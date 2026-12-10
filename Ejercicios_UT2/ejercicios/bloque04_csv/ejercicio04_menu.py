@@ -9,7 +9,7 @@ from ejercicio04_funciones import (
 )
 
 
-BASE_DIR = Path(__file__).resolve().parent.parent
+BASE_DIR = Path(__file__).resolve().parent.parent.parent
 RUTA_CSV = BASE_DIR / "datos" / "equipos.csv"
 
 

@@ -1,7 +1,8 @@
 from pathlib import Path
 
 
-DATOS_DIR = Path("datos")
+BASE_DIR = Path(__file__).resolve().parent.parent.parent
+DATOS_DIR = BASE_DIR / "datos"
 
 if not DATOS_DIR.is_dir():
     print(f"No se encontró la carpeta {DATOS_DIR}.")

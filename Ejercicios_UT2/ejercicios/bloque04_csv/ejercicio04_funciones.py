@@ -2,7 +2,7 @@ import csv
 from pathlib import Path
 
 
-BASE_DIR = Path(__file__).resolve().parent.parent
+BASE_DIR = Path(__file__).resolve().parent.parent.parent
 RUTA_PRUEBA = BASE_DIR / "datos" / "equipos_prueba.csv"
 CAMPOS = [
     "codigo",
