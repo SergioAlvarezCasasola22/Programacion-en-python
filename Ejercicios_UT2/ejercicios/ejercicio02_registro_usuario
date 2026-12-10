@@ -1,0 +1,13 @@
+from pathlib import Path
+
+ARCHIVO_USUARIOS = Path(__file__).resolve().parent.parent / "datos" / "usuarios.txt"
+
+nombre = input("Nombre: ").strip()
+departamento = input("Departamento: ").strip()
+
+if not nombre or not departamento:
+    print("El nombre y el departamento no pueden estar vacíos.")
+else:
+    with open(ARCHIVO_USUARIOS, "a", encoding="utf-8") as archivo:
+        archivo.write(f"{nombre}; {departamento}\n")
+    print("Usuario registrado correctamente.")

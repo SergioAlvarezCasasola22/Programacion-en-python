@@ -1,0 +1,34 @@
+from pathlib import Path
+
+ARCHIVO_USUARIOS = Path(__file__).resolve().parent.parent / "datos" / "usuarios.txt"
+
+try:
+    with open(ARCHIVO_USUARIOS, "r", encoding="utf-8") as archivo:
+        lineas = archivo.readlines()
+except FileNotFoundError:
+    print("No se encontró el archivo datos/usuarios.txt.")
+else:
+    usuarios = []
+    for numero, linea in enumerate(lineas, start=1):
+        if not linea.strip():
+            continue
+        partes = linea.strip().split(";", maxsplit=1)
+        if len(partes) != 2 or not all(parte.strip() for parte in partes):
+            print(f"Línea {numero} ignorada: se esperaba 'nombre; departamento'.")
+            continue
+        nombre, departamento = partes
+        nombre = nombre.strip()
+        departamento = departamento.strip()
+        usuarios.append((nombre, departamento))
+        print(f"{len(usuarios)}. {nombre} - {departamento}")
+
+    departamentos = {}
+    for _, departamento in usuarios:
+        departamentos[departamento] = departamentos.get(departamento, 0) + 1
+    print(f"Total de usuarios: {len(usuarios)}")
+    print("Usuarios por departamento:")
+    if not departamentos:
+        print("No hay usuarios registrados.")
+    else:
+        for departamento, cantidad in departamentos.items():
+            print(f"{departamento}: {cantidad}")

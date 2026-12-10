@@ -1,0 +1,6 @@
+from pathlib import Path
+
+ARCHIVO_LOG = Path(__file__).resolve().parent.parent / "resultados" / "app.log"
+
+with open(ARCHIVO_LOG, "a", encoding="utf-8") as archivo:
+    archivo.write("[INFO] Programa iniciado\n")
